@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "html2pdf.js": "^0.14.0",
+    "qrcode.react": "^4.2.0",
+    "react-qr-code": "^2.2.0",
+    "sweetalert2": "^11.26.24"
+  }
+}
